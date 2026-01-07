@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: hsl(233, 47%, 7%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+div.container {
+  min-width: 800px;
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.text-container {
+  width: 50%;
+  padding: 30px;
+  background-color: hsl(244, 37%, 16%);
+  color: white;
+}
+
+.image-container {
+  width: 50%;
+}
+
+h2 {
+  font-family: 'Inter', sans-serif;
+  max-width: 550px;
+  font-size: 28px;
+  padding-bottom: 20px;
+}
+
+.insight {
+  color: hsl(277, 64%, 61%);
+}
+
+.description {
+  font-size: 15px;
+  color: hsla(0, 0%, 80%, 0.75);
+  font-family: 'Lexend Deca', sans-serif;
+  padding-bottom: 10px;
+  max-width: 300px;
+}
+
+.closing-stat-container {
+  display: flex;
+  /* gap: 1.5rem; */
+  /* text-align: center; */
+  margin-top: 20px;
+  max-width: 75%;
+  justify-content: space-between;
+  /* border: 2px solid red; */
+}
+
+.closing-stat h2 {
+  color: hsla(0, 0%, 100%);
+  font-family: 'Inter', sans-serif;
+  padding-bottom: 5px;
+}
+
+.closing-stat p {
+  color: hsla(0, 0%, 80%, 0.75);
+  font-family: 'Lexend Deca', sans-serif;
+  font-size: 12px;
+  margin: 0;
+}
+
+.image-container {
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: hsl(277, 64%, 50%);
+  opacity: 45%;
+}
+img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
